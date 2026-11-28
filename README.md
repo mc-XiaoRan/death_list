@@ -37,15 +37,6 @@ scoreboard objectives setdisplay sidebar <name>
 
 Renaming does not delete the old objective — clear it with `/scoreboard objectives remove <old name>`.<br>改名不会自动删除旧计分项，需要手动 `/scoreboard objectives remove <旧名字>`。
 
-## Notes / 注意
-
-- Reloading again prints `An objective already exists by that name` in the log. It is harmless and does not reset anyone's count.
-- 再次加载时日志会打印 `An objective already exists by that name`，无害，也不会把任何人的计数清零。
-- The function lives in the `minecraft` namespace, so its id is `minecraft:death_list`.
-- 函数位于 `minecraft` 命名空间，id 为 `minecraft:death_list`。
-- No mods required — pure vanilla scoreboard.
-- 不需要任何模组，纯原版计分板。
-
 ## Repository layout / 仓库结构
 
 ```
