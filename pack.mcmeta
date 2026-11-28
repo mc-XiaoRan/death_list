@@ -1,0 +1,14 @@
+{
+    "pack": 
+    {
+        "description": "死亡榜，默认积分板名字为\"death_list\"，默认显示名字为“死亡榜”",
+        "max_format": 121,
+        "min_format": 48,
+        "pack_format": 48,
+        "supported_formats": 
+        {
+            "max_inclusive": 121,
+            "min_inclusive": 48
+        }
+    }
+}
