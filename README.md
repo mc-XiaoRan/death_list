@@ -62,3 +62,9 @@ data/minecraft/tags/function/load.json
 ## License / 许可
 
 MIT
+
+
+## Links / 链接
+
+- Modrinth: https://modrinth.com/datapack/death_list
+- CurseForge: https://www.curseforge.com/minecraft/data-packs/death-list
