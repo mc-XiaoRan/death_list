@@ -1,6 +1,6 @@
 # Death List
 
-![Minecraft Java](https://img.shields.io/badge/Minecraft%20Java-1.21%20%E2%80%93%2026.3-green)
+![Minecraft Java](https://img.shields.io/badge/Minecraft%20Java-1.21%20%E2%80%93%2026.4-green)
 ![Environment](https://img.shields.io/badge/environment-datapack-orange)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
@@ -23,7 +23,7 @@ A sidebar scoreboard that shows how many times each player has died. Nothing to 
 
 ## Compatibility / 兼容性
 
-Minecraft Java Edition **1.21 – 26.3** (data pack format 48 – 121)<br>Minecraft Java 版 **1.21 – 26.3**（数据包格式 48 – 121）
+Minecraft Java Edition **1.21 – 26.4** (data pack format 48 – 129)<br>Minecraft Java 版 **1.21 – 26.4**（数据包格式 48 – 129）
 
 ## Installation / 安装
 
